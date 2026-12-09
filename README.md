@@ -9,13 +9,15 @@ Grid Network ขนาด nxn ช่อง ประเภทของช่อ�
 - 0 (ช่องสีเขียว): ช่องว่าง บินผ่านได้ปกติ (Cost = 1)
 - 1 (ช่องสีอิฐ): ตึกสูง หรือ เขตห้ามบิน (Impassable / บินผ่านไม่ได้)
 - 2 (ช่องลมสีขาว): โซนลมแรง (Wind Zone) หากบินผ่านจะต้องใช้พลังงานเพิ่ม (Cost = 5)
+
 การเคลื่อนที่: โดรนสามารถบินได้ 4 ทิศทาง (ขึ้น, ลง, ซ้าย, ขวา)
 
 ![Map Illustration](img/Screenshot%202026-12-09%20141942.png)
 
 ## Tasks
 ให้นักศึกษาเขียนโปรแกรม Python ใน module blind_search และ heuristic_search ภายในคลาส StudentSolver เท่านั้น อนุญาตให้ดัดแปลงคลาส StudentSolver ได้ตามต้องการ แต่ห้ามแก้ไขโค้ดส่วนอื่น
+
 ## จุดประสงค์
 เพื่อเปรียบเทียบการทำงานของอัลกอริทึม 2 กลุ่ม ดังนี้:
 - 1: Blind Search (Uninformed Search) ให้เลือก Implement อย่างน้อย 1 อัลกอริทึม เพื่อหาเส้นทางที่ optimal จาก Start ไปยัง Goal
-- 2: Heuristic Search (Informed Search) ให้ Implement อัลกอริทึม A Search* โดยนักศึกษาจะต้องสร้าง Custom Heuristic Function ของกลุ่มตัวเอง (ไม่อนุญาตให้ใช้ Manhattan หรือ Euclidean distances โดยไม่ดัดแปลง)
+- 2: Heuristic Search (Informed Search) ให้ Implement อัลกอริทึม A* Search โดยนักศึกษาจะต้องสร้าง Custom Heuristic Function ของกลุ่มตัวเอง (ไม่อนุญาตให้ใช้ Manhattan หรือ Euclidean distances โดยไม่ดัดแปลง)
